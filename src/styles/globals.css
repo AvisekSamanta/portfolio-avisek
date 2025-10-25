@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global tweaks */
+:root { color-scheme: light dark; }
+
+/* Fancy gradient text utility */
+.gradient-text {
+  background: linear-gradient(90deg, #22d3ee, #a78bfa, #f472b6);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4s linear infinite;
+}
